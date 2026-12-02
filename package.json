@@ -11,8 +11,8 @@
     "readable-stream": "npm:@unabandoned/readable-stream@^4"
   },
   "devDependencies": {
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4"
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0"
   },
   "scripts": {
     "prepare": "git config core.hooksPath .githooks || true",
