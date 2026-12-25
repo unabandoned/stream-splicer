@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.1.6](https://github.com/unabandoned/stream-splicer/compare/stream-splicer-v2.1.5...stream-splicer-v2.1.6) (2026-12-25)
+
+
+### Dependencies & maintenance
+
+* ship only runtime files ([#44](https://github.com/unabandoned/stream-splicer/issues/44)) ([fa26e43](https://github.com/unabandoned/stream-splicer/commit/fa26e4386e81de09862eac46c34c82c489e168ea))
+
 ## [2.1.5](https://github.com/unabandoned/stream-splicer/compare/stream-splicer-v2.1.4...stream-splicer-v2.1.5) (2026-10-09)
 
 

@@ -1,6 +1,6 @@
 {
   "name": "@unabandoned/stream-splicer",
-  "version": "2.1.5",
+  "version": "2.1.6",
   "files": [
     "index.js"
   ],
